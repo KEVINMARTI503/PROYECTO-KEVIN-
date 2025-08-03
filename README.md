@@ -1,9 +1,10 @@
-# Login moderno e interactivo✨
-Creación de un login en HTML, CSS y JavaScript para crear un diseño de página de inicio de sesión completo con animaciones de inicio de sesión y registro. se usa CSS Flexbox, transición CSS para obtener algunos efectos de animación geniales y también fotogramas clave CSS.
+# Calculadora JS
 
+<img src="https://i.ibb.co/QJBNx5v/Screen-Shot-2021-01-31-at-22-41-36.png" alt="drawing" width="400"/>
 
-# Muestra del login
-Captura del login: 
+**Calculadora desarrollada en este tutorial:** https://youtu.be/7YDagj3cVAk
 
-![image](https://github.com/Parraes/Login-animado-web/assets/116099928/13eca0ed-aeb2-4da8-9f43-eecf3a803b19)
-
+Tecnologías:
+- HTML
+- Css
+- JavaScript
